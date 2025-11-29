@@ -1,0 +1,15 @@
+
+body {
+ margin:0;font-family:Arial;transition:.3s;
+ background:#111;color:#fff;
+}
+.light { background:#fff;color:#000; }
+.hero {
+ height:80vh;
+ background:url('../assets/images/hero.jpg');
+ background-size:cover;background-position:center;
+}
+.navbar {display:flex;justify-content:space-between;padding:20px;}
+.card {padding:30px;margin:20px;background:#222;border-radius:12px;}
+.light .card {background:#eee;}
+/* Style: Urban Hustle Energy (B) */
